@@ -5,7 +5,7 @@
     "": {
       "name": "svg-reverse",
       "dependencies": {
-        "ace-builds": "1.45.0",
+        "ace-builds": "1.45.2",
         "fflate": "0.8.3",
         "gsap": "3.15.0",
         "jquery": "4.0.0",
@@ -99,7 +99,7 @@
 
     "@thednp/dommatrix": ["@thednp/dommatrix@3.1.4", "", {}, "sha512-vNI1uA4My/z4Z7btrPsQ9mEV/ZC1bzl2ZdXPIHZiY3U6fHREKDFdNA97Z9VE57dzavgG9FHQZ5EKkpLBbwGx7g=="],
 
-    "ace-builds": ["ace-builds@1.45.0", "", {}, "sha512-tAAorvbQRlsdDeuf4RnBLgaRk4HVT9td2D4QKEqXyuQkZmFoqHxl9JuV2o1XkuDT+zOreooGPiG1tU/Y+pNFkg=="],
+    "ace-builds": ["ace-builds@1.45.2", "", {}, "sha512-a0IADaETGBnBW5CIkniUJn7F+NyTuHWKqlv1A8FXaMmFflJsMGnU3TzkiyslInqIZ3odfcVKOdXBGIKBefzFDA=="],
 
     "daisyui": ["daisyui@5.8.3", "", {}, "sha512-BCMsfKOgxxYWt4tYezGkn9VR/4IUqtnPFRSBvBjavI3n8sfk2t0CE1oGk4yQJSsd5x6beT1oGZt/WUvVeEP40g=="],
 
