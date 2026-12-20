@@ -14,7 +14,7 @@
     "fflate": "0.8.3",
     "gsap": "3.15.1",
     "jquery": "4.1.0",
-    "svg-path-commander": "2.4.0",
+    "svg-path-commander": "2.4.4",
     "sweetalert2": "11.26.28"
   },
   "devDependencies": {
