@@ -10,7 +10,7 @@
         "gsap": "3.15.1",
         "jquery": "4.1.0",
         "svg-path-commander": "2.4.0",
-        "sweetalert2": "11.26.28",
+        "sweetalert2": "11.26.33",
       },
       "devDependencies": {
         "@tailwindcss/vite": "4.3.5",
@@ -163,7 +163,7 @@
 
     "svg-path-commander": ["svg-path-commander@2.4.0", "", { "dependencies": { "@thednp/dommatrix": "^3.1.4" } }, "sha512-adcNMyhgdL+7Ruhwapx/c799NtNMk1+A3uyQYvg3H3biwBFaekhqvWx7iMB1RpYKMxlOdgu9OMhcvkWZsqHtbA=="],
 
-    "sweetalert2": ["sweetalert2@11.26.28", "", {}, "sha512-UCLlliU5dgAT9BKnCFYVd320uZukb219WyZQD+Tg441FSlR0YekSK25iPr0BaZqQ5Wjbj2ypku72dyEcPaK8lw=="],
+    "sweetalert2": ["sweetalert2@11.26.33", "", {}, "sha512-Xsj5wRQMfdf4vdWq4aMdLM4nvpdX3re47U4FTW2zqp+KWAwE6NZ0azCynmUmncxXz4dYDmidWf0SdwJ86OU72g=="],
 
     "tailwindcss": ["tailwindcss@4.3.5", "", {}, "sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ=="],
 
